@@ -1,0 +1,27 @@
+<div class="css">
+<div class="container">
+    <h1>Calculadora de hidratação</h1>
+    Digite seu peso (kg): <br>
+    <input type="number" [(ngModel)]="peso" placeholder="Digite seu peso">
+    <p>
+        <label for="meu-select">Escolha uma opção:</label><br>
+
+        <select name="meuSeletor" [(ngModel)]="opcaoSelecionada">
+
+            <option [ngValue]="null" disabled>Selecione uma opção</option>
+
+            @for (opcao of nivelDeAtividade; track opcao.id) {
+            <option [ngValue]="opcao.id">
+                {{ opcao.descricao }}
+            </option>
+            }
+        </select>
+    <p>
+        <button (click)="calcular()">Calcular</button>
+    <p>
+    <p class="texto-resultado">
+    Quantidade diária de água recomendada: {{ aguaResultado | number:'1.2-2' }} litros</p>
+    <p class="texto-resultado">
+    Quantidade de garrafas de 500ml recomendada: {{ garrafa | number:'1.0-0' }}</p>
+    <p class="frase-impacto">“Cada garrafa ou canudo que você recusa hoje é uma vida marinha que você salva amanhã. Escolha reutilizar, não descartar.”</p>
+</div> </div>

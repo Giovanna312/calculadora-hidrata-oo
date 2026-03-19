@@ -1,0 +1,72 @@
+.css{
+    font-family: "Segoe UI", Arial, sans-serif;
+    margin: 0;
+    height: 100vh;
+
+    display: flex;
+    justify-content: center; 
+    align-items: center;     
+
+    background: #c2e9fb; 
+}
+
+.container {
+    background-color: rgba(255, 255, 255, 0.95);
+    padding: 30px 40px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    text-align: center;
+    width: 350px;
+    max-width: 90%; 
+}
+
+h1 {
+    color: #1f164e;
+    margin-bottom: 20px;
+    text-shadow: 1px 1px 3px rgba(3, 3, 3, 0.1);
+}
+
+input[type="number"],
+select {
+    padding: 10px;
+    width: 100%;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: all 0.2s ease;
+}
+
+input[type="number"]:focus,
+select:focus {
+    border-color: #4da6ff;
+    outline: none;
+}
+
+button {
+    padding: 10px 16px;
+    border: none;
+    background-color: #a4b4d3;
+    color: #160000;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background 0.2s ease;
+}
+
+button:hover {
+    background-color: #6983b8;
+}
+
+p.texto-resultado {
+    margin-top: 15px;
+    font-size: 18px;
+    font-weight: 600;
+    color: #1f164e;
+}
+
+p.frase-impacto {
+    margin-top: 20px;
+    font-style: italic;
+    color: #007acc;
+}
